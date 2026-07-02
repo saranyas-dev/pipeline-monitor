@@ -1,0 +1,94 @@
+{
+  "pipelines": [
+    {
+      "id": 1,
+      "pipeline_name": "Weather ETL Pipeline",
+      "status": "Success",
+      "start_time": "2026-06-30 08:00:00",
+      "duration_seconds": 30,
+      "records_processed": 43991,
+      "error_message": null
+    },
+    {
+      "id": 2,
+      "pipeline_name": "Sales Data Pipeline",
+      "status": "Failed",
+      "start_time": "2026-06-30 09:00:00",
+      "duration_seconds": 12,
+      "records_processed": 0,
+      "error_message": "Connection timeout error"
+    },
+    {
+      "id": 3,
+      "pipeline_name": "HR Data Pipeline",
+      "status": "Success",
+      "start_time": "2026-06-30 10:00:00",
+      "duration_seconds": 45,
+      "records_processed": 15000,
+      "error_message": null
+    },
+    {
+      "id": 4,
+      "pipeline_name": "Inventory Pipeline",
+      "status": "Running",
+      "start_time": "2026-06-30 11:00:00",
+      "duration_seconds": 0,
+      "records_processed": 0,
+      "error_message": null
+    },
+    {
+      "id": 5,
+      "pipeline_name": "Finance Pipeline",
+      "status": "Success",
+      "start_time": "2026-06-29 08:00:00",
+      "duration_seconds": 60,
+      "records_processed": 28000,
+      "error_message": null
+    },
+    {
+      "id": 6,
+      "pipeline_name": "Weather ETL Pipeline",
+      "status": "Failed",
+      "start_time": "2026-06-29 09:00:00",
+      "duration_seconds": 5,
+      "records_processed": 0,
+      "error_message": "Schema mismatch in source data"
+    },
+    {
+      "id": 7,
+      "pipeline_name": "Sales Data Pipeline",
+      "status": "Success",
+      "start_time": "2026-06-29 10:00:00",
+      "duration_seconds": 38,
+      "records_processed": 52000,
+      "error_message": null
+    },
+    {
+      "id": 8,
+      "pipeline_name": "HR Data Pipeline",
+      "status": "Success",
+      "start_time": "2026-06-28 08:00:00",
+      "duration_seconds": 42,
+      "records_processed": 14800,
+      "error_message": null
+    },
+    {
+      "id": 9,
+      "pipeline_name": "Inventory Pipeline",
+      "status": "Failed",
+      "start_time": "2026-06-28 09:00:00",
+      "duration_seconds": 8,
+      "records_processed": 0,
+      "error_message": "Authentication failed"
+    },
+    {
+      "id": 10,
+      "pipeline_name": "Finance Pipeline",
+      "status": "Success",
+      "start_time": "2026-06-28 10:00:00",
+      "duration_seconds": 55,
+      "records_processed": 27500,
+      "error_message": null
+    }
+  ]
+}
